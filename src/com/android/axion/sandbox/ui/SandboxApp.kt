@@ -1031,20 +1031,6 @@ fun AppDetailScreen(
 
             if (isSecuritySetup) {
                 item {
-                    PreferenceGroup {
-                        item {
-                            SwitchPreference(
-                                title = stringResource(R.string.lock_app_title),
-                                summary = stringResource(R.string.lock_app_description),
-                                checked = app.isLocked,
-                                onCheckedChange = { onLockToggle(app) },
-                                icon = if (app.isLocked) Icons.Filled.Lock else Icons.Outlined.Lock,
-                            )
-                        }
-                    }
-                }
-
-                item {
                     HideSettingsDropdown(
                         app = app,
                         onHideToggle = onHideToggle,
@@ -1634,19 +1620,6 @@ private fun AppQuickActionsSheet(
                                 )
                             }
                         }
-                    )
-                }
-            }
-        }
-
-        item {
-            PreferenceGroup {
-                item {
-                    SwitchPreference(
-                        title = stringResource(R.string.action_lock),
-                        checked = app.isLocked,
-                        onCheckedChange = { onLockToggle(app) },
-                        icon = if (app.isLocked) Icons.Filled.Lock else Icons.Outlined.Lock,
                     )
                 }
             }

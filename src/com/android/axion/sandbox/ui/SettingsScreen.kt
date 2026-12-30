@@ -127,17 +127,6 @@ fun SettingsScreen(
 
             item {
                 Spacer(modifier = Modifier.height(12.dp))
-                LockedAppBehaviorSection(
-                    currentBehavior = currentLockedAppBehavior,
-                    currentTimeout = currentLockedAppTimeout,
-                    timeoutOptions = timeoutOptions,
-                    onChangeBehavior = onChangeLockedAppBehavior,
-                    onChangeTimeout = onChangeLockedAppTimeout
-                )
-            }
-
-            item {
-                Spacer(modifier = Modifier.height(12.dp))
                 PrivateSectionBehaviorSection(
                     currentBehavior = currentPrivateBehavior,
                     currentTimeout = currentPrivateTimeout,
